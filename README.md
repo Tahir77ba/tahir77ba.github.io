@@ -1,6 +1,6 @@
 # MR – Technik verbindet.
 
-Persönliche digitale Visitenkarte · V0.5
+Persönliche digitale Visitenkarte · V0.6
 
 Homepage: https://roethlisberger.cc/
 
@@ -17,10 +17,10 @@ Homepage: https://roethlisberger.cc/
 | firstName / lastName | Vor- und Nachname (beide erforderlich) |
 | phone | Internationale Telefonnummer mit + und Landesvorwahl |
 | email | Öffentliche E-Mail-Adresse |
-| whatsapp | Internationale WhatsApp-Nummer mit + und Landesvorwahl |
-| street / postalCode / city / country | Optionale öffentliche Adresse |
 | website | HTTPS-Adresse der eigenen Homepage |
 | linkedin | HTTPS-Adresse des LinkedIn-Profils |
+
+Die öffentliche Visitenkarte enthält bewusst keine Wohnanschrift und keine WhatsApp-Verlinkung.
 
 Nicht gewünschte Angaben als leere Zeichenfolge "" belassen. Leere Kontaktfelder werden nicht angezeigt. Ungültige Telefon-, E-Mail- und URL-Formate werden ebenfalls ausgeblendet. Bei einer ungültigen oder nicht erreichbaren JSON-Datei zeigt die Homepage einen Hinweis statt fehlerhafter Kontaktdaten.
 
@@ -32,7 +32,7 @@ Die Website ist statisch und unabhängig vom privaten Heimnetz. Die vCard wird l
 
 ## Dateien
 
-- index.html: freigegebenes Design V0.4, Kontaktlogik V0.5
+- index.html: freigegebenes Design V0.4, Kontaktlogik V0.6
 - contact.json: zentrale öffentliche Kontaktdaten
 - CNAME: Zuordnung der Domain; nicht verändern
 - README.md: diese Anleitung
